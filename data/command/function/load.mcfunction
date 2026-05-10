@@ -1,0 +1,2 @@
+tellraw @a ["",{"text":"Welcome to the Datapack by ","color":"green"},{"text":"BARchitect","bold":true,"color":"dark_blue"},{"text":"! Have lots of fun discovering advancements!","color":"green"}]
+advancement grant @a only command:root_advancements/root

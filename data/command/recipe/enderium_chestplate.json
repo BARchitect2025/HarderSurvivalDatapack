@@ -1,0 +1,51 @@
+{
+  "type": "smithing_transform",
+  "base": "minecraft:netherite_chestplate",
+  "template": "music_disc_5",
+  "addition": "music_disc_blocks",
+  "result": {
+    "id": "minecraft:netherite_chestplate",
+    "components": {
+        "item_name": "Enderium Chestplate",
+        "rarity": "epic",
+        "item_model": "tutorial:enderium_chestplate",
+        "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "minecraft:armor_chestplate",
+          "amount": 9,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "minecraft:armor_toughness_chestplate",
+          "amount": 4,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:max_health",
+          "id": "minecraft:max_health_chestplate",
+          "amount": 5,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "minecraft:knockback_resistance_chestplate",
+          "amount": 0.1,
+          "operation": "add_value",
+          "slot": "chest"
+        }
+      ],
+            "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "tutorial:enderium",
+        "equip_sound": "entity.enderman.ambient",
+        "swappable": true
+      },
+      "max_damage": 724
+    }
+  }
+}

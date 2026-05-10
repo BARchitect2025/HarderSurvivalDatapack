@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "F": ["minecraft:flint"],
+    "S": ["minecraft:stick"]
+  },
+  "pattern": [
+    " FF",
+    " SF",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:wooden_axe",
+    "components": {
+        "item_model": "tutorial:flint_axe",
+        "item_name": "Flint Axe",
+        "max_damage": 5
+    }
+  }
+}

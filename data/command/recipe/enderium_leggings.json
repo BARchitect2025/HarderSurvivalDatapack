@@ -1,0 +1,51 @@
+{
+  "type": "smithing_transform",
+  "base": "minecraft:netherite_leggings",
+  "template": "music_disc_5",
+  "addition": "music_disc_blocks",
+  "result": {
+    "id": "minecraft:netherite_leggings",
+    "components": {
+        "item_name": "Enderium Leggings",
+        "rarity": "epic",
+        "item_model": "tutorial:enderium_leggings",
+        "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "minecraft:armor_leggings",
+          "amount": 7,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "minecraft:armor_toughness_leggings",
+          "amount": 4,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:max_health",
+          "id": "minecraft:max_health_leggings",
+          "amount": 5,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "minecraft:knockback_resistance_leggings",
+          "amount": 0.1,
+          "operation": "add_value",
+          "slot": "legs"
+        }
+      ],
+            "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "tutorial:enderium",
+        "equip_sound": "entity.enderman.ambient",
+        "swappable": true
+      },
+      "max_damage": 671
+    }
+  }
+}

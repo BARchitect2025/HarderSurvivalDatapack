@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NFN",
+    "FWF",
+    "BBB"
+  ],
+  "key": {
+    "N": [
+      "minecraft:netherite_ingot"
+    ],
+    "F": [
+      "minecraft:fire_coral"
+    ],
+    "B": [
+      "minecraft:blaze_rod"
+    ],
+    "W": [
+      "minecraft:wither_skeleton_skull"
+    ]
+  },
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "components": {
+      "minecraft:item_model": "tutorial:custom_sword",
+      "minecraft:item_name": "Nether Sword",
+      "minecraft:max_damage": 1257,
+      "minecraft:enchantments": {
+          "minecraft:sharpness": 10,
+          "minecraft:fire_aspect": 5,
+          "minecraft:sweeping_edge": 7,
+          "minecraft:mending": 1
+        }
+      }
+    }
+  }

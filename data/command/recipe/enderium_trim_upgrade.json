@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ESE",
+    "CEC",
+    "PPP"
+  ],
+  "key": {
+    "E": [
+      "minecraft:end_stone"
+    ],
+    "P": [
+      "minecraft:purpur_block"
+    ],
+    "S": [
+      "minecraft:eye_armor_trim_smithing_template"
+    ],
+    "C": [
+      "minecraft:end_crystal"
+    ]
+  },
+  "result": {
+    "id": "minecraft:music_disc_5",
+    "components": {
+      "minecraft:item_name": "Enderium Upgrade",
+      "!minecraft:jukebox_playable": {},
+      "minecraft:max_stack_size": 64,
+      "minecraft:item_model": "tutorial:enderium_trim_upgrade",
+      "minecraft:lore": [
+        {
+          "text": "Smithing Template",
+          "color": "#808080",
+          "italic": false
+        },
+        {
+          "text": "",
+          "italic": false
+        },
+        {
+          "text": "Applies to:",
+          "color": "#808080",
+          "italic": false
+        },
+        {
+          "text": " Netherite Equipment",
+          "color": "#0000ff",
+          "italic": false
+        },
+        {
+          "text": "Ingredients:",
+          "color": "#808080",
+          "italic": false
+        },
+        {
+          "text": " Enderium Ingot",
+          "color": "#0000ff",
+          "italic": false
+        }
+      ],
+      "minecraft:rarity": "epic"
+    }
+  }
+}

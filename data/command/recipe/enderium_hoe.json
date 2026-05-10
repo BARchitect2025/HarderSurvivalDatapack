@@ -1,0 +1,38 @@
+{
+  "type": "smithing_transform",
+  "base": "netherite_hoe",
+  "addition": "music_disc_blocks",
+  "template": "music_disc_5",
+  "result": {
+    "components": {
+      "minecraft:max_damage": 2731,
+      "minecraft:item_model": "tutorial:enderium_hoe",
+      "minecraft:item_name": "Enderium Hoe",
+      "rarity": "epic",
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "#minecraft:incorrect_for_netherite_tool",
+            "speed": 20,
+            "correct_for_drops": false
+          },
+          {
+            "blocks": "#minecraft:mineable/hoe",
+            "speed": 20,
+            "correct_for_drops": true
+          }
+        ],
+        "default_mining_speed": 1,
+        "damage_per_block": 1
+      },
+      "minecraft:enchantable": {
+        "value": 41
+      },
+      "minecraft:repairable": {
+        "items": "minecraft:music_disc_blocks"
+      }
+    },
+    "count": 1,
+    "id": "minecraft:netherite_hoe"
+  }
+}

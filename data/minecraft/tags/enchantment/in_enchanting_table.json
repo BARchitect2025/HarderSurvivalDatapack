@@ -1,0 +1,6 @@
+{ "values": [
+    "command:expadd",
+    "command:speed",
+    "command:pick_handle",
+    "command:boost"
+]}

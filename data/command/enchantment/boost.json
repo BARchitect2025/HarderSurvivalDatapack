@@ -1,0 +1,28 @@
+{
+    "description": "Combat Boost",
+    "supported_items": "#minecraft:chest_armor",
+    "primary_items": "#minecraft:chest_armor",
+    "slots": ["chest"],
+    "weight": 1,
+    "anvil_cost": 2,
+    "min_cost": {
+        "base": 9,
+        "per_level_above_first": 0
+    },
+    "max_cost": {
+        "base": 31,
+        "per_level_above_first": 0
+    },
+    "max_level": 1,
+    "effects": {
+        "minecraft:post_attack": [{
+            "enchanted": "victim",
+            "affected": "victim",
+            "effect": {
+                "type": "minecraft:run_function",
+                "function": "command:boostench"
+            }
+            }
+        ]
+    }
+}

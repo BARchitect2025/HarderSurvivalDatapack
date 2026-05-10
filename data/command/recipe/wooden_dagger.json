@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " W",
+    "S "
+  ],
+  "key": {
+    "W": "#minecraft:planks",
+    "S": [
+      "minecraft:stick"
+    ]
+  },
+  "result": {
+    "id": "minecraft:wooden_sword",
+    "components": {
+      "minecraft:item_model": "tutorial:wooden_dagger",
+      "minecraft:item_name": "Wooden Dagger",
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "minecraft:attack_damage",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "minecraft:attack_speed",
+          "amount": -1.5,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:lore": [
+        {
+          "text": ""
+        },
+        {
+          "text": "When in Main Hand:",
+          "color": "#808080",
+          "italic": false
+        },
+        {
+          "text": " 3 Attack Damage",
+          "color": "#008000",
+          "italic": false
+        },
+        {
+          "text": " 2.5 Attack Speed",
+          "color": "#008000",
+          "italic": false
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:max_damage": 19
+    },
+    "count": 1
+  }
+}

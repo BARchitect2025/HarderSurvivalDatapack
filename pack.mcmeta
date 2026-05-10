@@ -1,0 +1,37 @@
+{
+	"pack": {
+		"pack_format": 94.1,
+		"description": "Datapack with recipes"
+	},
+	"filter": {
+        "block": [
+    {
+        "namespace": "minecraft",
+        "path": "recipe/shield.json"
+        },
+	{
+        "namespace": "minecraft",
+        "path": "recipe/wooden_pickaxe.json"
+    	},
+    {
+        "namespace": "minecraft",
+        "path": "recipe/wooden_sword.json"
+    	},
+    {
+        "namespace": "minecraft",
+        "path": "recipe/wooden_axe.json"
+    	},
+    {
+        "namespace": "minecraft",
+        "path": "recipe/stone_axe.json"
+    	},
+    {
+        "namespace": "minecraft",
+        "path": "recipe/stone_pickaxe.json"
+    	},
+    {
+        "namespace": "minecraft",
+        "path": "recipe/stone_sword.json"
+    	}
+	]
+}}

@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": [
+      "minecraft:blaze_rod"
+    ],
+    "P": [
+      "minecraft:blaze_powder"
+    ],
+    "N": [
+      "minecraft:netherite_ingot"
+    ]
+  },
+  "pattern": [
+    "PNP",
+    "PNP",
+    "PBP"
+  ],
+  "result": {
+    "components": {
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "minecraft:attack_damage",
+          "amount": 13,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "minecraft:attack_speed",
+          "amount": -2.4,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:item_model": "tutorial:super_sword",
+      "minecraft:item_name": "Blazeborn Sword",
+      "minecraft:tooltip_display": {
+        "hide_tooltip": false,
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:lore": [
+        {
+          "text": "",
+          "italic": false
+        },
+        {
+          "text": "When in Main Hand:",
+          "color": "#808080",
+          "italic": false
+        },
+        {
+          "text": " 14 Attack Damage",
+          "color": "#008000",
+          "italic": false
+        },
+        {
+          "text": " 1.6 Attack Speed",
+          "color": "#008000",
+          "italic": false
+        }
+      ]
+    },
+    "count": 1,
+    "id": "minecraft:netherite_sword"
+  }
+}

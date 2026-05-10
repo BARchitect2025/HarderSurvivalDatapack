@@ -1,0 +1,30 @@
+{
+    "description": "Exp Multiply",
+    "supported_items": "#minecraft:swords",
+    "primary_items": "#minecraft:swords",
+    "slots": ["mainhand"],
+    "weight": 7,
+    "anvil_cost": 12,
+    "min_cost": {
+        "base": 19,
+        "per_level_above_first": 0
+    },
+    "max_cost": {
+        "base": 28,
+        "per_level_above_first": 0
+    },
+    "max_level": 1,
+    "effects": {
+        "minecraft:mob_experience": [{
+            "effect": {
+                "type": "minecraft:multiply",
+                "factor": 5
+            },
+            "requirements": {
+                "condition": "entity_properties",
+                "entity": "this",
+                "predicate": { "flags": { "is_sneaking": false }}
+            }
+        }]
+    }
+}

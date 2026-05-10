@@ -1,0 +1,51 @@
+{
+  "type": "smithing_transform",
+  "base": "minecraft:netherite_boots",
+  "template": "music_disc_5",
+  "addition": "music_disc_blocks",
+  "result": {
+    "id": "minecraft:netherite_boots",
+    "components": {
+        "item_name": "Enderium Boots",
+        "rarity": "epic",
+        "item_model": "tutorial:enderium_boots",
+        "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "minecraft:armor_boots",
+          "amount": 4,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "minecraft:armor_toughness_boots",
+          "amount": 4,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:max_health",
+          "id": "minecraft:max_health_boots",
+          "amount": 5,
+          "operation": "add_value",
+          "slot": "feet"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "minecraft:knockback_resistance_boots",
+          "amount": 0.1,
+          "operation": "add_value",
+          "slot": "feet"
+        }
+      ],
+        "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "tutorial:enderium",
+        "equip_sound": "entity.enderman.ambient",
+        "swappable": true
+      },
+      "max_damage": 653
+    }
+  }
+}

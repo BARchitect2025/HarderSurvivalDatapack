@@ -1,0 +1,51 @@
+{
+  "type": "smithing_transform",
+  "base": "minecraft:netherite_helmet",
+  "template": "music_disc_5",
+  "addition": "music_disc_blocks",
+  "result": {
+    "id": "minecraft:netherite_helmet",
+    "components": {
+        "item_name": "Enderium Helmet",
+        "rarity": "epic",
+        "item_model": "tutorial:enderium_helmet",
+        "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "minecraft:armor_helmet",
+          "amount": 4,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "minecraft:armor_toughness_helmet",
+          "amount": 4,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:max_health",
+          "id": "minecraft:max_health_helmet",
+          "amount": 5,
+          "operation": "add_value",
+          "slot": "head"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "minecraft:knockback_resistance_helmet",
+          "amount": 0.1,
+          "operation": "add_value",
+          "slot": "head"
+        }
+      ],
+      "minecraft:equippable": {
+        "slot": "head",
+        "asset_id": "tutorial:enderium",
+        "equip_sound": "entity.enderman.ambient",
+        "swappable": true
+      },
+      "max_damage": 642
+    }
+  }
+}

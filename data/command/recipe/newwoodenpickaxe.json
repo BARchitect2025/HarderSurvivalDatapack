@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "TS ",
+    "TS "
+  ],
+  "key": {
+    "W": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "string"
+  },
+  "result": {
+    "id": "minecraft:wooden_pickaxe",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " OO",
+    "TSO",
+    "TS "
+  ],
+  "key": {
+    "O": "minecraft:cobblestone",
+    "S": "minecraft:stick",
+    "T": "string"
+  },
+  "result": {
+    "id": "minecraft:stone_axe",
+    "count": 1
+  }
+}

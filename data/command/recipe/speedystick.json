@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "U": [
+      "minecraft:sugar"
+    ],
+    "S": [
+      "minecraft:stick"
+    ]
+  },
+  "pattern": [
+    " U ",
+    "USU",
+    " U "
+  ],
+  "result": {
+    "components": {
+      "minecraft:custom_data": {
+        "speedy": true
+      },
+      "minecraft:item_name": {
+        "text": "Speedy Stick",
+        "color": "#00ffff"
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 10000000,
+        "animation": "spear",
+        "on_consume_effects": []
+      },
+      "minecraft:max_stack_size": 1
+    },
+    "count": 1,
+    "id": "minecraft:stick"
+  }
+}

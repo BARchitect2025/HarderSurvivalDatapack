@@ -1,0 +1,1 @@
+execute as @e[type=item,nbt={Item:{id:"minecraft:stone_button",count:4,components:{"minecraft:custom_name":{"text":"Stone Chunk","italic":false}}}}] at @s as @e[type=item,nbt={Item:{id:"minecraft:dirt",count:1}},distance=..1] run function command:craft/craft_cobble

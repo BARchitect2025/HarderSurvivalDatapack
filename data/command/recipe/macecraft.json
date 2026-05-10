@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BN",
+    "LBB",
+    "BL "
+  ],
+  "key": {
+    "N": "minecraft:netherite_block",
+    "L":  "minecraft:leather",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "minecraft:mace",
+    "count": 1
+  }
+}

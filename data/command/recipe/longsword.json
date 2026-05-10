@@ -1,0 +1,68 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": [
+      "minecraft:iron_ingot"
+    ],
+    "S": [
+      "minecraft:stick"
+    ]
+  },
+  "pattern": [
+    " I ",
+    "III",
+    "ISI"
+  ],
+  "result": {
+    "components": {
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "minecraft:attack_damage",
+          "amount": 9,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "minecraft:attack_speed",
+          "amount": -3,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:item_model": "tutorial:longsword",
+      "minecraft:item_name": "Longsword",
+      "minecraft:tooltip_display": {
+        "hide_tooltip": false,
+        "hidden_components": [
+          "minecraft:attribute_modifiers"
+        ]
+      },
+      "minecraft:lore": [
+        {
+          "text": "",
+          "italic": false
+        },
+        {
+          "text": "When in Main Hand:",
+          "color": "#808080",
+          "italic": false
+        },
+        {
+          "text": " 10 Attack Damage",
+          "color": "#008000",
+          "italic": false
+        },
+        {
+          "text": " 1 Attack Speed",
+          "color": "#008000",
+          "italic": false
+        }
+      ]
+    },
+    "count": 1,
+    "id": "minecraft:iron_sword"
+  }
+}
