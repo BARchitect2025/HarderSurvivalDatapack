@@ -10,9 +10,9 @@
     ]
   },
   "pattern": [
-    " I ",
-    "III",
-    "ISI"
+    "  I",
+    "II ",
+    "SI "
   ],
   "result": {
     "components": {

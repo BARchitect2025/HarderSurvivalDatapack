@@ -7,27 +7,11 @@
         "block": [
     {
         "namespace": "minecraft",
-        "path": "recipe/shield.json"
-        },
-	{
-        "namespace": "minecraft",
-        "path": "recipe/wooden_pickaxe.json"
-    	},
-    {
-        "namespace": "minecraft",
         "path": "recipe/wooden_sword.json"
     	},
     {
         "namespace": "minecraft",
         "path": "recipe/wooden_axe.json"
-    	},
-    {
-        "namespace": "minecraft",
-        "path": "recipe/stone_axe.json"
-    	},
-    {
-        "namespace": "minecraft",
-        "path": "recipe/stone_pickaxe.json"
     	},
     {
         "namespace": "minecraft",
