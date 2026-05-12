@@ -1,4 +1,5 @@
 { "values": [
     "command:expadd",
-    "command:speed"
+    "command:speed",
+    "command:true_smite"
 ]}
