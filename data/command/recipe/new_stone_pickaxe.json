@@ -1,17 +1,18 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "equipment",
   "pattern": [
-    "WWW",
+    "OOO",
     "TS ",
     "TS "
   ],
   "key": {
-    "W": "#minecraft:planks",
+    "O": "minecraft:cobblestone",
     "S": "minecraft:stick",
     "T": "string"
   },
   "result": {
-    "id": "minecraft:wooden_pickaxe",
+    "id": "minecraft:stone_pickaxe",
     "count": 1
   }
 }

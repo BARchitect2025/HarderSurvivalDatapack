@@ -1,5 +1,5 @@
 {
-    "description": "Long Handle",
+    "description": "Pick Reach",
     "supported_items": "#minecraft:pickaxes",
     "primary_items": "#minecraft:pickaxes",
     "slots": ["mainhand"],
